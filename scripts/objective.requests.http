@@ -1,0 +1,19 @@
+### Create Objective
+POST http://localhost:3333/objectives
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YmQ1YzBlNS1jYjkwLTRmMjUtYThmYy01ODAyMDUxOTA0ZGYiLCJlbWFpbCI6Im1hcmlhbmFAdGVzdC5jb20iLCJpYXQiOjE3OTY0Mjk4NDh9.ZZo2M6ILyF1LoPfXPvYXnnp92AQJKjTuNY6sylBSmwg
+
+{
+    "name": "Teste",
+    "target_amount": 500
+}
+
+### Get objective
+GET http://localhost:3333/objectives/1ef2a7ec-00f0-4347-b842-043ea8310b68
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YmQ1YzBlNS1jYjkwLTRmMjUtYThmYy01ODAyMDUxOTA0ZGYiLCJlbWFpbCI6Im1hcmlhbmFAdGVzdC5jb20iLCJpYXQiOjE3OTY0Mjk4NDh9.ZZo2M6ILyF1LoPfXPvYXnnp92AQJKjTuNY6sylBSmwg
+
+### Get All objectives
+GET http://localhost:3333/objectives
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YmQ1YzBlNS1jYjkwLTRmMjUtYThmYy01ODAyMDUxOTA0ZGYiLCJlbWFpbCI6Im1hcmlhbmFAdGVzdC5jb20iLCJpYXQiOjE3OTY0Mjk4NDh9.ZZo2M6ILyF1LoPfXPvYXnnp92AQJKjTuNY6sylBSmwg
